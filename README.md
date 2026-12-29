@@ -1,5 +1,7 @@
 # ShotClean
 
+> 在线体验：[https://shotclean.xrsx06.workers.dev/](https://shotclean.xrsx06.workers.dev/)
+
 轻量级、零服务器、纯本地运行的社交平台截图无痕脱敏拼接工具。
 
 所有像素检测、本地 OCR 辅助识别、局部自动吸色与无缝拼接均在浏览器内完成，原图不会上传至任何服务器；核心代码约 85 KB，支持 PWA 离线使用。
