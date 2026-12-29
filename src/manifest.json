@@ -1,0 +1,10 @@
+{
+  "name": "ShotClean 截图无痕脱敏拼接",
+  "short_name": "ShotClean",
+  "description": "纯本地手机截图无痕切除与拼接工具，支持 B站、PiliPlus、微博国际版、X 网页版",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#0f172a",
+  "icons": []
+}
